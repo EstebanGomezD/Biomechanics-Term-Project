@@ -1,0 +1,7 @@
+element_id,role,condition,proximal_landmark,distal_landmark,angle_vector,item_count,body_mass_fraction_per_item,sagittal_model_mass_kg,nominal_length_divided_by_stature,nominal_length_m,com_fraction_from_proximal,radius_of_gyration_divided_by_length,nominal_sagittal_inertia_about_com_kg_m2,source_and_status
+hat,rigid_link,both,H,S,H to S,1,0.67800000,52.20600000,0.28800000,0.51840000,0.62600000,0.49600000,3.45154673,"Anthropometry slides 2 and 7, Fig. 4.1 and Table 4.1. Nominal from 1.80 m"
+thigh_pair,rigid_link,both,H,K,K to H,2,0.10000000,15.40000000,0.24500000,0.44100000,0.43300000,0.32300000,0.31246613,"Anthropometry slides 2 and 7, Fig. 4.1 and Table 4.1. Nominal from 1.80 m"
+shank_pair,rigid_link,both,K,A,A to K,2,0.04650000,7.16100000,0.24600000,0.44280000,0.43300000,0.30200000,0.12805684,"Anthropometry slides 2 and 7, Fig. 4.1 and Table 4.1. Nominal from 1.80 m"
+foot_pair,mass_accounting_only,both,,,,2,0.01450000,2.23300000,,,,,,"Anthropometry slide 7, Table 4.1. Outside ankle cut"
+bar_assembly,external_point_mass,barbell_only,,B,,1,,20.00000000,,,,,0.00000000,Project master sheet v0.3. Reported mass. Bar spin is omitted in the point-mass model
+bar_assembly,external_point_mass,barbell_plus_plates,,B,,1,,50.00000000,,,,,0.00000000,Project master sheet v0.3. Reported mass. Bar spin is omitted in the point-mass model

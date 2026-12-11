@@ -1,0 +1,57 @@
+{
+  "barbell_only": {
+    "fy_N": [
+      708.3408600000001,
+      859.4148600000001,
+      929.6642700000001
+    ],
+    "fx_N": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mz_Nm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bar_0p10m_posterior_mz_Nm": [
+      19.620000000000005,
+      19.620000000000005,
+      19.620000000000005
+    ]
+  },
+  "barbell_plus_plates": {
+    "fy_N": [
+      1002.6408600000001,
+      1153.71486,
+      1223.96427
+    ],
+    "fx_N": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mz_Nm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "bar_0p10m_posterior_mz_Nm": [
+      49.050000000000004,
+      49.050000000000004,
+      49.050000000000004
+    ]
+  },
+  "numerical_checks": {
+    "joined_frames": 748,
+    "repetitions": 11,
+    "nominal_core_frames": 418,
+    "max_force_residual_N": 2.5579538487363607e-13,
+    "max_moment_residual_Nm": 2.540190280342358e-13,
+    "alternative_projected_thigh_length_m": 0.35313617995515467,
+    "alternative_projected_shank_length_m": 0.3832503975188609,
+    "common_curve_start_pct": 26.0,
+    "common_curve_end_pct": 74.0
+  }
+}
